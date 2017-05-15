@@ -1,7 +1,8 @@
 Hi I am a graduate student in Computer Science at CCIS, Northeastern University
+
 My Projects: 
-1. Developer interpretter for my own programming language PS11 in PDP course.
-2. Also developed an interpretter for the same.
+1. Developer interpreter for my own programming language PS11 in PDP course.
+2. Also developed an interpreter for the same.
 3. Text Segmentation using Viterbi Algorithm on a unigram model.
 4. Currently working on a web development project. 
 
