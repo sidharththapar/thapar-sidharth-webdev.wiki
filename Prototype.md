@@ -1,4 +1,4 @@
-* # Press-Portal implements various user-to-user and user-to-domain-relations:
+# Press-Portal implements various user-to-user and user-to-domain-relations:
 
 ## USER-TO-USER Relationships-
 ### 1. Reader can subscribe to Publisher.
