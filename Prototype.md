@@ -1,9 +1,7 @@
 # Press-Portal implements various user-to-user and user-to-domain-relations:
 
-## USER-TO-USER Relationships-
+## USER-TO-USER Relationships and their testing steps-
 ### 1. Reader can subscribe to Publisher.
-
-Testing Steps:
 
 Login > Click on "All Publishers"(left panel on profile page) > Select a publisher > "Subscribe" button will appear on the publisher blog page > Click on it > on the left panel you can click on "My Subscriptions" accordian to check your subscriptions.
 
