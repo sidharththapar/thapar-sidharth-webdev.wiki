@@ -15,6 +15,7 @@ Login > Click on "Readers you follow" accordian on the left tab > click on "X" s
 ## USER-TO-DOMAIN OBJECT Relationships-
 1. Reader can save a post.
 There are two ways to can save a post. 
+
 i) Search Tab in the header > select a dropdown item > Click on "Search" button > Click on the "Search Results" Tab > Click on a post title > On the right panel post will will appear. > Click on "Save" button > Click on "Saved Posts" on the left panel once you land on the profile page to view your saved post.
 
 ii) Click on "All Publishers" > Select a publisher name from the right panel > Publisher Blog page will appear > CLick on a published "POST" > Detailed Post page will appear > Click on save button. To check follow the above steps to saved posts.
