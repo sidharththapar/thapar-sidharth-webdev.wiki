@@ -70,25 +70,25 @@ any user (anonymous/reader/publisher/admin) can navigate to the search page clic
 I will be covering Admin use cases in detail. 
 
 ## Use Cases for Admin
-1. An admin creates a user-
+### 1. An admin creates a user-
 * Login with admin/admin 
 * Click on "Add New User"
 * Enter details and submit. 
 
-2. An admin lists all users
+### 2. An admin lists all users
 * Login with admin/admin 
 * Click on Monitor All Users
 * Here you can see all the registered users and their details listed(if on desktop).
 * Also you can see the new user you just created.
 
-3. An admin edits/updates a particular user
+### 3. An admin edits/updates a particular user
 * Once you Click on Monitor All Users you can see all the registered users and their details.
 * You can click on the "PENCIL" symbol beside the user details.
 * the details will appear in the Edit area at the top of the list in the Edit user section which was epty previously.
 * here you can edit the details and click on "OK" icon. 
 * you can view the edited user details in the list below.
 
-4. An admin removes a user
+### 4. An admin removes a user
 * From the list of users you can click on the "TRASH" icon beside the edit icon on a user record.
 
 ***
