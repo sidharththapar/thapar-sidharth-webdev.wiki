@@ -9,11 +9,14 @@ My Projects:
 
 This repository is for web development course.
 
-URL for assignment hosted on Heroku: https://thapar-sidharth-assignment1.herokuapp.com/
+URL for assignment hosted on Heroku: 
+https://thapar-sidharth-assignment1.herokuapp.com/
 
-Github Link to my assignment: https://github.com/sidharththapar/thapar-sidharth-webdev
+Github Link to my assignment: 
+https://github.com/sidharththapar/thapar-sidharth-webdev
 
-Heroku Link to my project (Press-Portal): press-portal.herokuapp.com
+Heroku Link to my project (Press-Portal): 
+https://press-portal.herokuapp.com/#!/
 
 Heroku link to assignment: 
 https://github.com/sidharththapar/press-portal
